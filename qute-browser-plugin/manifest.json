@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2,
+  "name": "Keyboard Browser Control",
+  "version": "1.0",
+  "description": "Control your browser with keyboard shortcuts, qutebrowser-style",
+  
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "<all_urls>"
+  ],
+  
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["hints.css"],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ],
+  
+  "background": {
+    "scripts": ["background.js"]
+  },
+  
+  "browser_action": {
+    "default_title": "Keyboard Browser Control"
+  }
+}

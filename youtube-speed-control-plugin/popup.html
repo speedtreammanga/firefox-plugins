@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 200px;
+      padding: 10px;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+    .preset-buttons {
+      display: flex;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+    .preset-btn {
+      flex: 1;
+      padding: 8px 4px;
+      background: #4285f4;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .preset-btn:hover {
+      background: #3367d6;
+    }
+    .speed-control {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .speed-btn {
+      width: 30px;
+      height: 30px;
+      background: #5f6368;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .speed-btn:hover {
+      background: #3c4043;
+    }
+    .speed-display {
+      font-size: 16px;
+      font-weight: bold;
+      min-width: 60px;
+      text-align: center;
+    }
+    .reset-btn {
+      #position: absolute;
+      #top: 10px;
+      #right: 10px;
+      #width: 25px;
+      #height: 25px;
+      background: #e1e1e1;
+      color: #333;
+      border: none;
+      border-radius: 4px;
+      padding: 2px 6px;
+      cursor: pointer;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .reset-btn:hover {
+      background: #a1a1a1;
+    }
+    .row {
+      display: flex;
+    }
+    .align-right {
+      justify-content: right;
+    }
+    .mb {
+      margin-bottom: 8px;
+    }
+    .space-between {
+      justify-content: space-between;
+    }
+    .bold {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="row space-between mb">
+    <div><span class="bold">YTB Video Speed</span></div>
+    <button class="reset-btn" id="resetBtn">Reset</button>
+  </div>
+  
+  <div class="preset-buttons">
+    <button class="preset-btn" data-speed="1">1x</button>
+    <button class="preset-btn" data-speed="1.5">1.5x</button>
+    <button class="preset-btn" data-speed="2">2x</button>
+    <button class="preset-btn" data-speed="2.5">2.5x</button>
+    <button class="preset-btn" data-speed="3">3x</button>
+  </div>
+  
+  <div class="speed-control">
+    <button class="speed-btn" id="decreaseBtn">-</button>
+    <div class="speed-display" id="speedDisplay">1.0x</div>
+    <button class="speed-btn" id="increaseBtn">+</button>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
